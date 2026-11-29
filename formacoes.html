@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Percursos de formação continuada em Ensino Religioso, com reflexões pedagógicas, diversidade, tecnologias e materiais de apoio à prática docente." name="description"/>
+<title>Formações · Profa. Roselli</title>
+<link href="logo-roselli.png" rel="icon"/>
+<style>
+    :root{
+      --pet:#1f5a60;
+      --pet-2:#153f45;
+      --sage:#e4ece2;
+      --cream:#fbf7f0;
+      --paper:#fffdf8;
+      --clay:#ac7457;
+      --ink:#23484b;
+      --muted:#61716e;
+      --line:#d4ddd3;
+      --soft:#f1eee7;
+      --shadow:0 10px 24px rgba(22,47,50,.08);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}
+    img{max-width:100%;display:block}
+    a{color:inherit}
+    .wrap{width:min(1180px,92%);margin:auto}
+    .skip{position:absolute;left:-9999px}
+    .skip:focus{left:16px;top:16px;background:#fff;padding:12px;border-radius:8px;z-index:1000}
+
+    header{background:rgba(251,247,240,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+    .topbar{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .brand img{width:42px;height:48px;object-fit:contain}
+    .brand strong{display:block;font:700 23px Georgia,serif}
+    .brand small{display:block;font-size:12px;color:var(--muted)}
+    .back{font-size:14px;color:var(--pet);text-decoration:none}
+    .back:hover{text-decoration:underline;text-underline-offset:4px}
+
+    .hero{padding:36px 0 24px;border-bottom:1px solid #1b4c51;background:#255d63;color:#fff}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:28px;align-items:start}
+    .kicker{display:inline-block;background:rgba(255,255,255,.14);color:#f7efe4;border:1px solid rgba(255,255,255,.28);padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+    h1{font:700 clamp(34px,4.6vw,54px)/1.08 Georgia,serif;margin:14px 0 14px;letter-spacing:-.6px}
+    .hero p{margin:0;color:#edf3ef;max-width:900px}
+    .hero-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;box-shadow:var(--shadow)}
+    .hero-card h3{margin:0 0 8px;font:700 20px Georgia,serif}
+    .hero-card p{margin:0;color:var(--muted);font-size:14px}
+    .quick-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .quick-links a{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 14px;text-decoration:none;font-size:14px;font-weight:700;color:var(--pet)}
+    .quick-links a:hover{background:var(--sage)}
+
+    .page{display:grid;grid-template-columns:270px minmax(0,1fr);gap:26px;padding:28px 0 56px}
+    .toc{position:sticky;top:88px;align-self:start;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+    .toc h2{margin:0 0 14px;font:700 18px Georgia,serif}
+    .toc ol{list-style:none;padding:0;margin:0}
+    .toc li+li{margin-top:8px}
+    .toc a{text-decoration:none;color:var(--ink);display:block;padding:9px 10px;border-radius:10px;font-size:14px}
+    .toc a:hover{background:var(--sage)}
+    .toc .mini{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+
+    .content{display:grid;gap:22px}
+    .post{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+    .post-cover{aspect-ratio:16/7;background:#d8e1d7;overflow:hidden}
+    .post-cover img{width:100%;height:100%;object-fit:cover}
+    .post-body{padding:22px}
+    .meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+    .tag{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--soft);color:var(--pet);padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+    .post h2{margin:0 0 8px;font:700 clamp(29px,3.6vw,38px)/1.14 Georgia,serif}
+    .subtitle{margin:0 0 14px;color:var(--clay);font-weight:700}
+    .lead{margin:0 0 18px;color:var(--muted)}
+    .info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 8px}
+    .info{background:#f8f4ec;border:1px solid #e7ddd0;border-radius:14px;padding:14px}
+    .info strong{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--clay);margin-bottom:6px}
+    .info p{margin:0;font-size:14px;color:var(--ink)}
+    .section-title{margin:22px 0 10px;font:700 20px Georgia,serif}
+    .bullets{margin:0;padding-left:18px;color:var(--muted)}
+    .bullets li+li{margin-top:8px}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:10px;border:1px solid var(--pet);background:var(--pet);color:#fff;text-decoration:none;font-weight:700;font-size:14px}
+    .btn.alt{background:transparent;color:var(--pet)}
+    .image-credit{margin-top:12px;font-size:12px;color:var(--muted)}
+
+    .note{background:linear-gradient(180deg,#edf2eb 0%, #f8faf7 100%);border:1px solid var(--line);border-radius:18px;padding:20px}
+    .note h2{margin:0 0 8px;font:700 26px Georgia,serif}
+    .note p{margin:0;color:var(--muted)}
+
+    footer{padding:26px 0 34px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px}
+    footer strong{display:block;color:var(--ink);margin-bottom:4px}
+
+    @media (max-width: 980px){
+      .hero-grid,.page{grid-template-columns:1fr}
+      .toc{position:static}
+    }
+    @media (max-width: 720px){
+      .topbar{padding:12px 0;align-items:flex-start;flex-direction:column}
+      .brand strong{font-size:21px}
+      .hero{padding:26px 0 18px}
+      h1{font-size:32px}
+      .info-grid{grid-template-columns:1fr}
+      .post-body{padding:18px}
+      .quick-links a{font-size:13px;padding:9px 12px}
+    }
+    .topbar{justify-content:flex-start;flex-direction:column;align-items:flex-start;gap:7px}.back{align-self:flex-start;font-size:13px}
+  </style>
+<style> .hero-grid{grid-template-columns:1fr}.hero{padding:24px 0}.hero h1{margin:8px 0 10px;font-size:clamp(28px,3.5vw,42px);color:#fff}.hero p{max-width:900px}.topbar{flex-direction:column;align-items:flex-start;gap:8px}.back{align-self:flex-start}article,section[id]{scroll-margin-top:145px}</style><style id="standard-site-header">.site-header-standard{position:static;top:auto;flex:none;background:#faf5ec;color:#255d63;border:0;backdrop-filter:none;line-height:normal}.site-header-inner{width:min(1160px,90%);margin:0 auto}.site-header-standard>.site-header-inner{min-height:64px;display:flex;align-items:center}.site-header-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#255d63}.site-header-brand img{display:block;width:48px;height:48px;object-fit:contain;flex:none}.site-header-brand strong{display:block;font:700 26px Georgia,serif;letter-spacing:0}.site-header-brand small{display:block;font:12px Arial,sans-serif;color:#5c6060;margin-top:2px}.site-header-return{background:#255d63;padding:9px 0}.site-header-back{display:inline-block;color:#fff;text-decoration:none;font:14px Arial,sans-serif}.site-header-back:hover{text-decoration:underline;text-underline-offset:4px}.site-header-back:focus-visible{outline:2px solid #fff;outline-offset:3px}@media(max-width:700px){.site-header-inner{width:92%}.site-header-standard>.site-header-inner{min-height:58px}.site-header-brand img{width:38px;height:38px}.site-header-brand strong{font-size:21px}.site-header-brand small{font-size:11px}.site-header-back{font-size:13px}.site-header-return{padding:8px 0}}</style></head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header-standard"><div class="site-header-inner"><a class="site-header-brand" href="index.html"><img alt="Logo da Profa. Roselli" height="48" src="logo-roselli.png" width="48"/><span><strong>Profa. Roselli</strong><small>Ensino Religioso em Diálogo</small></span></a></div><div class="site-header-return"><div class="site-header-inner"><a class="site-header-back" href="index.html">← Voltar à página inicial</a></div></div></header>
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<span class="kicker">Ensino Religioso</span>
+<h1>Formação continuada: saberes e práticas docentes</h1>
+<p>Este espaço reúne os temas das formações em Ensino Religioso, com reflexões, propostas pedagógicas e materiais de apoio para enriquecer a prática docente. Explore possibilidades de ensino que valorizam a diversidade, a equidade, o diálogo e o uso consciente das tecnologias na educação.</p>
+</div>
+</div>
+</section>
+<main class="wrap page" id="conteudo">
+<aside aria-label="Navegação da página" class="toc">
+<h2>Nesta página</h2>
+<ol>
+<li><a href="#terceira">Aprendizagens conectadas</a></li>
+<li><a href="#africanidades">Africanidades · Cultura, história e respeito</a></li>
+<li><a href="#fake-news">Fake news e ética digital</a></li>
+<li><a href="#computacao">Ensino Religioso e Computação</a></li>
+<li><a href="#vozes-da-nossa-rede">Compartilhe sua experiência</a></li>
+</ol>
+</aside>
+<div class="content">
+<article class="post" id="terceira">
+<div class="post-cover">
+<img alt="Professores reunidos em formação" src="https://commons.wikimedia.org/wiki/Special:FilePath/Teachers%20during%20training.jpg"/>
+</div>
+<div class="post-body">
+<div class="meta">
+<span class="tag">Aprendizagens conectadas</span>
+<span class="tag">Tecnologias e equidade</span>
+<span class="tag">2026</span>
+</div>
+<h2>Aprendizagens conectadas: tecnologias e equidade</h2>
+<p class="subtitle">Formação pensada para ampliar repertórios, fortalecer práticas e promover trocas entre educadores.</p>
+<p class="lead">Esta formação reúne discussões sobre docência, metodologias ativas, diversidade, cultura digital e possibilidades de trabalho pedagógico com intencionalidade. A proposta é aproximar teoria e prática, sempre com foco em contextos reais da escola.</p>
+<div class="info-grid">
+<div class="info"><strong>Foco</strong><p>Uso pedagógico das tecnologias com atenção à equidade e à participação dos estudantes.</p></div>
+<div class="info"><strong>Público</strong><p>Professores que desejam atualizar práticas e fortalecer projetos interdisciplinares.</p></div>
+<div class="info"><strong>Material</strong><p>Apresentação de Aprendizagens conectadas em PowerPoint.</p></div>
+</div>
+<h3 class="section-title">O que você encontra neste percurso</h3>
+<ul class="bullets">
+<li>reflexões sobre desafios contemporâneos da docência;</li>
+<li>ideias para tornar as aulas mais participativas e significativas;</li>
+<li>possibilidades de integração entre tecnologia, currículo e inclusão;</li>
+<li>incentivo à troca de experiências entre professores.</li>
+</ul>
+<div class="cta-row">
+<a class="btn" download="" href="outros/3%20forma%C3%A7%C3%A3o.pptx">Baixar apresentação</a>
+<a class="btn alt" href="#vozes-da-nossa-rede">Compartilhar experiência</a>
+</div>
+<p class="image-credit">Imagem ilustrativa via Wikimedia Commons.</p>
+</div>
+</article>
+<article class="post" id="africanidades">
+<div class="post-cover">
+<img alt="Crianças em atividade cultural escolar" src="https://commons.wikimedia.org/wiki/Special:FilePath/Children%20Play%20at%20Africa%20Culture%20Festival%20at%20School.jpg"/>
+</div>
+<div class="post-body">
+<div class="meta">
+<span class="tag">Africanidades</span>
+<span class="tag">Cultura e história</span>
+<span class="tag">Projeto pedagógico</span>
+</div>
+<h2>Africanidades: cultura, história e respeito</h2>
+<p class="subtitle">Um percurso formativo para valorizar saberes afro-brasileiros e fortalecer práticas antirracistas na escola.</p>
+<p class="lead">A proposta de Africanidades amplia o olhar sobre identidade, memória, resistência, arte, religiosidades, culinária, personalidades negras e contribuições africanas e afro-brasileiras para a formação do país. É um material rico para projetos, culminâncias e atividades em sala.</p>
+<div class="info-grid">
+<div class="info"><strong>Foco</strong><p>Valorização da cultura afro-brasileira e enfrentamento de estereótipos e preconceitos.</p></div>
+<div class="info"><strong>Aplicação</strong><p>Projetos temáticos, murais, rodas de conversa, leitura, pesquisa e exposições.</p></div>
+<div class="info"><strong>Material</strong><p>Apresentação em PowerPoint e acervo complementar.</p></div>
+</div>
+<h3 class="section-title">Tópicos abordados</h3>
+<ul class="bullets">
+<li>história e resistência negra;</li>
+<li>palavras de origem africana e influências culturais;</li>
+<li>arte, literatura, música, culinária e oralidade;</li>
+<li>personalidades negras e religiosidades de matriz africana.</li>
+</ul>
+<div class="cta-row">
+<a class="btn" download="" href="outros/Projeto_Africanidades_Cultura,_História_e_Respeito.pptx">Baixar material</a>
+<a class="btn alt" href="biblioteca.html">Ir para a biblioteca</a>
+</div>
+<p class="image-credit">Imagem ilustrativa via Wikimedia Commons.</p>
+</div>
+</article>
+<article class="post" id="fake-news">
+<div class="post-cover">
+<img alt="Professora mostrando um celular aos estudantes" src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20teacher%20showing%20some%20students%20something%20on%20a%20phone.jpg"/>
+</div>
+<div class="post-body">
+<div class="meta">
+<span class="tag">Fake news</span>
+<span class="tag">Ética digital</span>
+<span class="tag">Leitura crítica</span>
+</div>
+<h2>Fake news e ética digital</h2>
+<p class="subtitle">Uma formação voltada para leitura crítica, responsabilidade ao compartilhar e cidadania digital.</p>
+<p class="lead">Este percurso ajuda o professor a trabalhar com os estudantes a análise de mensagens, vídeos, prints e notícias compartilhadas em redes sociais. O objetivo é incentivar a verificação de fontes, a reflexão ética e a postura responsável diante das informações.</p>
+<div class="info-grid">
+<div class="info"><strong>Foco</strong><p>Checagem, pensamento crítico, responsabilidade digital e combate à desinformação.</p></div>
+<div class="info"><strong>Uso em aula</strong><p>Debates, estudos de caso, análise de mensagens e atividades de verificação.</p></div>
+<div class="info"><strong>Material</strong><p>Slide temático para formação ou trabalho com turmas.</p></div>
+</div>
+<h3 class="section-title">Perguntas que essa formação ajuda a responder</h3>
+<ul class="bullets">
+<li>como identificar sinais de uma informação duvidosa?</li>
+<li>por que conferir autoria, data e contexto antes de compartilhar?</li>
+<li>como orientar os estudantes a agir com prudência nas redes?</li>
+<li>de que forma a ética digital se relaciona com respeito e convivência?</li>
+</ul>
+<div class="cta-row">
+<a class="btn" download="" href="outros/slide fake news.pptx">Baixar apresentação</a>
+<a class="btn alt" href="criador-de-prompt.html">Acessar criador de prompt</a>
+</div>
+<p class="image-credit">Imagem ilustrativa via Wikimedia Commons.</p>
+</div>
+</article>
+<article class="post" id="computacao">
+<div class="post-cover">
+<img alt="Estudantes utilizando um computador" src="https://commons.wikimedia.org/wiki/Special:FilePath/Students%20using%20a%20computer.jpg"/>
+</div>
+<div class="post-body">
+<div class="meta">
+<span class="tag">Ensino Religioso</span>
+<span class="tag">Computação</span>
+<span class="tag">Integração curricular</span>
+</div>
+<h2>Ensino Religioso e Computação</h2>
+<p class="subtitle">Integração entre área do conhecimento, cultura digital e resolução de problemas com intencionalidade pedagógica.</p>
+<p class="lead">Esta seção organiza ideias para aproximar o Ensino Religioso dos conhecimentos de Computação, valorizando investigação, análise crítica de tecnologias, produção de conteúdos e reflexão sobre convivência, direitos, diversidade e sustentabilidade.</p>
+<div class="info-grid">
+<div class="info"><strong>Foco</strong><p>Pensamento computacional, cultura digital, ética e uso consciente das tecnologias.</p></div>
+<div class="info"><strong>Anos finais</strong><p>Possibilidades de trabalho do 6º ao 9º ano, com ou sem tecnologia disponível.</p></div>
+<div class="info"><strong>Apoio</strong><p>Planejamentos, propostas interdisciplinares e ferramentas do site.</p></div>
+</div>
+<h3 class="section-title">Possibilidades de abordagem</h3>
+<ul class="bullets">
+<li>classificação, organização e interpretação de informações;</li>
+<li>análise de circulação de conteúdos e dados no ambiente digital;</li>
+<li>produção de registros, murais, sequências e projetos com autoria estudantil;</li>
+<li>discussão sobre direitos, privacidade, respeito e impactos sociais da tecnologia.</li>
+</ul>
+<div class="cta-row">
+<a class="btn" href="criador-plano-religioso-roselli.html">Ir para o criador de planos</a>
+<a class="btn alt" href="biblioteca.html">Consultar a biblioteca</a>
+</div>
+<p class="image-credit">Imagem ilustrativa via Wikimedia Commons.</p>
+</div>
+</article>
+<section class="note" id="vozes-da-nossa-rede">
+<h2>Faça um post sobre sua experiência</h2>
+<p>Professor(a), compartilhe sua experiência com as formações pedagógicas ou com os materiais do acervo. Conte o que aplicou em sala, quais ideias surgiram, que resultados observou e o que pode inspirar outros educadores.</p>
+<div class="cta-row"><a class="btn" href="vozes-da-nossa-rede.html">Acessar Vozes da Nossa Rede</a></div>
+</section>
+</div>
+</main>
+<footer>
+<strong>Profa. Roselli · Ensino Religioso</strong>
+<p>Formações, materiais e percursos pedagógicos organizados para facilitar o estudo e a prática docente.</p>
+</footer>
+</body>
+</html>
